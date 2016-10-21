@@ -7,5 +7,5 @@
 ## **What problem does PriceLimit solve?**
 Attachment lets calculate the final cost faster than using simple calculator. Special when your hands are busy. Reminder about limit of budget allow to save money and not commit unnecassary purchases.
 
-Do you want to join?
-romanenkonata95@gmail.com
+Do you want to join the team?
+Address: romanenkonata95@gmail.com
