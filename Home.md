@@ -1,4 +1,4 @@
-## **Welcome to the pricelimit wiki!**
+# ## **Welcome to the pricelimit wiki!**
 ## PriceLimit is designed to do the following:
 1. Scan and recognize price 
 1. Calculate the final cost of purchases
