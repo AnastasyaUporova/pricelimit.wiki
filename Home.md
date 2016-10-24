@@ -8,4 +8,4 @@
 Attachment lets calculate the final cost faster than using simple calculator. Special when your hands are busy. Reminder about limit of budget allow to save money and not commit unnecassary purchases.
 
 **Do you want to join the team?**
-_Address: romanenkonata95@gmail.com_
+_Address: uporova.n.s@gmail.com_
