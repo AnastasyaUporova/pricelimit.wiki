@@ -7,8 +7,8 @@ Think there's some cool feature that a project should be able to do? Awesome! Op
 * It's time **to start making changes**. Make an associated commit message, which explain a particular change. This is one way of feedback. 
 * If you have little code but want to share some ideas, if you need help or advice, **open pull request**. And don't forget  about pull request message, you can ask for feedback from specific people of our team or all team.
 * Well now, someone of **team will review your changes** and may have questions or comments. Our team will write a message if there is a bug in the code, and you can fix it in your branch and push up the change.
-* Was reviewed your request? Was tested your branch? Was verified your changes in production? It's time to merge your code into the master branch.
-* Congratulation to you!
+* Was reviewed your request? Was tested your branch? Was verified your changes in production? It's **time to merge** your code into the master branch.
+* **Congratulation to you!**
 
 ## Suggesting Enhancements is just! But our team asks please follow the simple rules of designing changes:
 * Pull-request should be well designed and contain an exhaustive description.
