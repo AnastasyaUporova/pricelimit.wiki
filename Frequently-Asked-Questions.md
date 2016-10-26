@@ -1,0 +1,3 @@
+1. Do you want to join the team? Address: uporova.n.s@gmail.com
+2. How to contact with the development team?
+3. And so on.....
