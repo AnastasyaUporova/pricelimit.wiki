@@ -10,4 +10,4 @@ Attachment lets calculate the final cost faster than using simple calculator. Sp
 # Contributing
 You'd like to contribute to my portfolio repo? Thank you. While this repository is specifically geared to showing my work, there are a couple of really great ways to contribute:
 * [Reporting Bugs]  (https://github.com/AnastasyaUporova/pricelimit/blob/master/CONTRIBUTING.md)
-* ссылка на Suggesting Enhancements
+* [Suggesting Enhancements] (https://github.com/AnastasyaUporova/pricelimit/wiki/How-Suggest-Enhancements)
