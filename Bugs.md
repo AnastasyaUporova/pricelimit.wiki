@@ -1,0 +1,1 @@
+The calculator does not work properly? Please contact the customer support
