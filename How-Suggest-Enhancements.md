@@ -2,7 +2,7 @@
 Think there's some cool feature that a project should be able to do? Awesome! Open an issue and describe what the enhancement is and why it would be useful.
 
 ## How you can suggest enhancements?
-* **For start create a new brunch.** Extremely important that your new branch is created off of master when working on a * feature or a fix.
+* **For start create a new brunch.** Extremely important that your new branch is created off of master when working on a *feature or a fix.
 * **Name your branch.** Name of branch must match the destination (_«user-content-cache-key», «submodules-init-task»_), so that others can see what is being worked on.
 * It's time **to start making changes**. Make an associated commit message, which explain a particular change. This is one way of feedback. 
 * If you have little code but want to share some ideas, if you need help or advice, **open pull request**. And don't forget  about pull request message, you can ask for feedback from specific people of our team or all team.
