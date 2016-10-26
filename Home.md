@@ -9,5 +9,5 @@ Attachment lets calculate the final cost faster than using simple calculator. Sp
 
 # Contributing
 You'd like to contribute to my portfolio repo? Thank you. While this repository is specifically geared to showing my work, there are a couple of really great ways to contribute:
-1. 1. ссылка на Reporting Bugs 
-1. 2. ссылка на Suggesting Enhancements
+* 1. ссылка на Reporting Bugs 
+* 2. ссылка на Suggesting Enhancements
