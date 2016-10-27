@@ -2,7 +2,7 @@ Have an idea for PriceLimit? Found a bug? We encourage you to start a conversati
 
 Если вы не хотите добавляться к команде, но при этом у вас есть идеи как развить наш проект - [How Suggest Enhancements] (https://github.com/AnastasyaUporova/pricelimit/wiki/How-Suggest-Enhancements).
 
-Если вы хотите участвовать в обсуждениях и работать в команде, то прочтите следующую инструкцию:
+If you want to take part in our project,  this page can help you:
 * Зайди в ветку [Do-you-want-join-team] (https://github.com/AnastasyaUporova/pricelimit/tree/Do-you-want-join-team).
 * Создайте там Pull request с заголовком "хочу в команду" и комментарием что хотите делать.
 * После рассмотрения вашей заявки, руководитель проекта ответит вам и отправит приглашение.
