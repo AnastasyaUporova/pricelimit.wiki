@@ -1,6 +1,6 @@
 Have an idea for PriceLimit? Found a bug? We encourage you to start a conversation on the PriceLimit Google Group or to file a new issue on GitHub before writing code. Announcing what you're working on (or even just your need or pain points) starts a collaborative process to identify general solutions and helps us all avoid duplicating effort.
 
-Если вы не хотите добавляться к команде, но при этом у вас есть идеи как развить наш проект - (https://github.com/AnastasyaUporova/pricelimit/wiki/How-Suggest-Enhancements).
+Если вы не хотите добавляться к команде, но при этом у вас есть идеи как развить наш проект - [How Suggest Enhancements] (https://github.com/AnastasyaUporova/pricelimit/wiki/How-Suggest-Enhancements).
 
 Если вы хотите участвовать в обсуждениях и работать в команде, то прочтите следующую инструкцию:
 * Зайди в ветку [Do-you-want-join-team] (https://github.com/AnastasyaUporova/pricelimit/tree/Do-you-want-join-team).
