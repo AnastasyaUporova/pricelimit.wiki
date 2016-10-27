@@ -13,7 +13,7 @@ Each of you can affect the quality of the application and make the product even 
 You'd like to contribute to my portfolio repo? Thank you. While this repository is specifically geared to showing my work, there are a couple of really great ways to contribute:
 * Participate in correcting errors
  
-  You are free to fix bugs in the application, it is necessary to get acquainted with the process of making changes to the source code
+  You are free to fix bugs in the application, it is necessary to get acquainted with the process of making changes to the source code.
   [Reporting Bugs]  (https://github.com/AnastasyaUporova/pricelimit/wiki/Bugs)
 
 * [Suggesting Enhancements] (https://github.com/AnastasyaUporova/pricelimit/wiki/How-Suggest-Enhancements)
