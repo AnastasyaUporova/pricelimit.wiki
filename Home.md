@@ -17,6 +17,7 @@ You'd like to contribute to my portfolio repo? Thank you. While this repository 
   [Reporting Bugs]  (https://github.com/AnastasyaUporova/pricelimit/wiki/Bugs)
 
 * [Suggesting Enhancements] (https://github.com/AnastasyaUporova/pricelimit/wiki/How-Suggest-Enhancements)
-* Tell about us. Write about it in your blog or social network, share their experiences with other developers.
+* Tell about us. 
+Write about it in your blog or social network, share their experiences with other developers.
 
 
