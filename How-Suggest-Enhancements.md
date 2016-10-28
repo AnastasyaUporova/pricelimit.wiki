@@ -14,3 +14,5 @@ Think there's some cool feature that a project should be able to do? Awesome! Op
 * Pull-request should be well designed and contain an exhaustive description.
 * The usual rule, a bug - one pull-request, one feature - a single pull request. Do not try to cram a lot of things at a pull-request.
 * And, please, follow the code style of our project, it is not the most important, but it is more convenient for all :)
+
+**Rule of suggest enhancements:** for suggest changes result of vote of team should be more than 50% - "yes". But if at least one person voted "no" and explained his position then the change will not be accepted.
