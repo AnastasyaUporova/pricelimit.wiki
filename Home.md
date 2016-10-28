@@ -10,10 +10,9 @@ Attachment lets calculate the final cost faster than using simple calculator. Sp
 # Contributing
 Each of you can affect the quality of the application and make the product even better.
 
-You'd like to contribute? Thank you. While this repository is specifically geared to showing us worked, there are a couple of really great ways to contribute:
+You'd like to contribute? Thank you. While this repository specifically focused on something to show you how we work, there are a couple of really great ways to contribute:
 * Participate in correcting errors
- 
-  You are free to fix bugs in the application, it is necessary to get acquainted with the process of making changes to the source code.
+ You are free to fix bugs in the application, it is necessary to get acquainted with the process of making changes to the source code.
   [Reporting Bugs]  (https://github.com/AnastasyaUporova/pricelimit/wiki/Bugs)
 
 * [Suggesting Enhancements] (https://github.com/AnastasyaUporova/pricelimit/wiki/How-Suggest-Enhancements)
