@@ -1,1 +1,1 @@
-Soon, the first version of the application will be developed. Later, a link to the download.
+Soon, the first version of the application will be developed. Later there will a link to the download.
