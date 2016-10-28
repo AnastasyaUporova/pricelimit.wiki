@@ -11,6 +11,7 @@ All messages about preparation new release and different infotmation of this top
 * and how install attachment
 
 all this would be publicate on [our site ](https://anastasyauporova.github.io/pricelimit/)
+If you want to get news about our project you can subscribe to newsletter "PriceLimit" on [GoogleGroups] (https://groups.google.com/forum/#!forum/pricelimit). 
 
 ## Where you can inform about bugs in attachment ?
 
