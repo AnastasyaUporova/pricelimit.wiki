@@ -3,7 +3,7 @@ Soon, the first version of the application will be developed. Later there will a
 
 
 НАПРИМЕР:
-* pricelimit 0.0.1 , руководство пользователя к pricelimit 0.0.1
+* pricelimit 0.0.1 , руководство пользователя к pricelimit 0.0.1 (дата выпуска: ##:##:2016)
 
-* pricelimit 0.1.2 , руководство пользователя к pricelimit 0.1.2
+* pricelimit 0.1.2 , руководство пользователя к pricelimit 0.1.2 (дата выпуска: ##:##:2016)
 
